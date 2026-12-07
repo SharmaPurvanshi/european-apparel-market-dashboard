@@ -141,7 +141,7 @@ uploaded = st.sidebar.file_uploader("Upload Eurostat CSV / TSV / Excel", type=["
 
 try:
     if uploaded is None:
-        raw = pd.read_csv(Path(__file__).parent / "data" / "sample_eurostat_apparel.csv")
+        raw = pd.read_csv(Path(__file__).parent /"sample_eurostat_apparel.csv")
         st.warning("Demo mode: these values are illustrative. Upload your Eurostat export in the sidebar for the real analysis.")
     else:
         raw = read_uploaded_file(uploaded)
